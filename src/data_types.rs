@@ -1,78 +1,109 @@
-// Scalar Types
-// Integer Types
-let y: u32 = 10;
+pub fn data_types() {
+    // =================================
+    // 1. Scalar Types
+    // =================================
 
-// Floating Point Types
+    // Integer Types
+    let integer: u32 = 10;
+    println!("Integer: {}", integer);
 
-let y: f32 = 3.0;
+    // Floating Point Types
+    let float: f32 = 3.0;
+    println!("Float: {}", float);
 
-// Numeric Operations
+    // =================================
+    // 2. Numeric Operations
+    // =================================
 
-fn main(){
-    // addition
+    // Addition
     let sum = 5 + 10;
+    println!("Sum: {}", sum);
 
-    // subtraction
+    // Subtraction
     let difference = 95.5 - 4.3;
+    println!("Difference: {}", difference);
 
-    // multiplication
+    // Multiplication
     let product = 4 * 30;
+    println!("Product: {}", product);
 
-    // division
+    // Division
     let quotient = 56.7 / 32.2;
-    let truncated = -5 / 3; // Results in -1
+    let truncated = -5 / 3;
 
-    // remainder
+    println!("Quotient: {}", quotient);
+    println!("Truncated Division: {}", truncated);
+
+    // Remainder
     let remainder = 43 % 5;
-}
+    println!("Remainder: {}", remainder);
 
-// Boolean
+    // =================================
+    // 3. Boolean Types
+    // =================================
 
-let t = true;
+    let is_true = true;
+    let is_false: bool = false;
 
-let t: bool = false;
+    println!("True: {}", is_true);
+    println!("False: {}", is_false);
 
-// Character Type
+    // =================================
+    // 4. Character Types
+    // =================================
 
-let c = 'z';
-let z: char = "ajay";
-let heart_eyed_cat = '😻';
+    let character = 'z';
+    let letter: char = 'A';
+    let heart_eyed_cat = '😻';
 
-// Compound Types
-// The Tuple Type
+    println!("Character: {}", character);
+    println!("Letter: {}", letter);
+    println!("Emoji: {}", heart_eyed_cat);
 
-fn main() {
+    // =================================
+    // 5. Compound Types - Tuples
+    // =================================
+
     let tup: (i32, f64, u8) = (500, 6.4, 1);
-}
 
-fn main() {
-    let tup = (500, 6.4, 1);
-
+    // Destructuring a tuple
     let (x, y, z) = tup;
-}
 
-// Accessing elements in tuple
-fn main() {
-    let x:(i32, f64, u8) = (500, 6.4, 1);
+    println!("Tuple values: {}, {}, {}", x, y, z);
 
-    let five_hundred = x.0;
-    let six_point_four = x.1;
-    let one = x.2;
-}
+    // Accessing tuple elements using index
+    let five_hundred = tup.0;
+    let six_point_four = tup.1;
+    let one = tup.2;
 
-// The Array Type
-fn main(){
+    println!("First element: {}", five_hundred);
+    println!("Second element: {}", six_point_four);
+    println!("Third element: {}", one);
+
+    // =================================
+    // 6. Compound Types - Arrays
+    // =================================
+
+    // Array declaration
     let a = [1, 2, 3, 4, 5];
 
-    let a: [i32; 5] = [1, 2, 3, 4, 5];
+    // Explicit array type
+    let numbers: [i32; 5] = [1, 2, 3, 4, 5];
 
-    let a = [3; 5];
+    // Array with repeated values
+    let repeated = [3; 5];
 
-}
+    println!("Array: {:?}", a);
+    println!("Numbers: {:?}", numbers);
+    println!("Repeated Array: {:?}", repeated);
 
-// Accessing Array elements
-fn main() {
-    let a = [1, 2, 3, 4, 5];
+    // =================================
+    // 7. Accessing Array Elements
+    // =================================
+
     let first = a[0];
     let second = a[1];
+
+    println!("First Element: {}", first);
+    println!("Second Element: {}", second);
 }
