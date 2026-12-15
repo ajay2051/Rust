@@ -13,11 +13,15 @@ mod ownership;
 #[path = "005_references.rs"]
 mod references;
 
+#[path = "006_slice_type.rs"]
+mod slice;
+
 use data_types::*;
 use functions::*;
 use guess_game::*;
 use ownership::*;
 use references::*;
+use slice::*;
 
 fn main() {
     guess_game();
@@ -25,4 +29,5 @@ fn main() {
     expressions();
     ownership();
     references();
+    slice();
 }
