@@ -16,6 +16,10 @@ mod references;
 #[path = "006_slice_type.rs"]
 mod slice;
 
+#[path = "007_struct.rs"]
+mod create_user;
+
+use create_user::*;
 use data_types::*;
 use functions::*;
 use guess_game::*;
@@ -30,4 +34,5 @@ fn main() {
     ownership();
     references();
     slice();
+    create_user();
 }
