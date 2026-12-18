@@ -22,6 +22,9 @@ mod create_user;
 #[path = "008_struct_example.rs"]
 mod result;
 
+#[path = "009_struct_methods.rs"]
+mod struct_method;
+
 use create_user::*;
 use data_types::*;
 use functions::*;
@@ -30,6 +33,7 @@ use ownership::*;
 use references::*;
 use result::*;
 use slice::*;
+use struct_method::*;
 
 fn main() {
     guess_game();
@@ -40,4 +44,5 @@ fn main() {
     slice();
     create_user();
     result();
+    struct_method();
 }
