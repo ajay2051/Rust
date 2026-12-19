@@ -31,6 +31,9 @@ mod enum_fn;
 #[path = "011_match_control_flow.rs"]
 mod match_control_flow_result;
 
+#[path = "012_let_else.rs"]
+mod let_else_result;
+
 use create_user::*;
 use data_types::*;
 use functions::*;
@@ -42,6 +45,7 @@ use slice::*;
 use struct_method::*;
 use enum_fn::enum_fn;
 use match_control_flow_result::*;
+use let_else_result::*;
 
 fn main() {
     guess_game();
@@ -55,4 +59,5 @@ fn main() {
     struct_method();
     enum_fn();
     match_control_flow_result();
+    let_else_result();
 }
