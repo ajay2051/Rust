@@ -25,6 +25,9 @@ mod result;
 #[path = "009_struct_methods.rs"]
 mod struct_method;
 
+#[path = "010_enum.rs"]
+mod enum_fn;
+
 use create_user::*;
 use data_types::*;
 use functions::*;
@@ -34,6 +37,7 @@ use references::*;
 use result::*;
 use slice::*;
 use struct_method::*;
+use enum_fn::enum_fn;
 
 fn main() {
     guess_game();
@@ -45,4 +49,5 @@ fn main() {
     create_user();
     result();
     struct_method();
+    enum_fn();
 }
