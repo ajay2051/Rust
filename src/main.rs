@@ -34,6 +34,9 @@ mod match_control_flow_result;
 #[path = "012_let_else.rs"]
 mod let_else_result;
 
+#[path = "013_vector.rs"]
+mod vector_result;
+
 use create_user::*;
 use data_types::*;
 use functions::*;
@@ -46,6 +49,7 @@ use struct_method::*;
 use enum_fn::enum_fn;
 use match_control_flow_result::*;
 use let_else_result::*;
+use vector_result::*;
 
 fn main() {
     guess_game();
@@ -60,4 +64,5 @@ fn main() {
     enum_fn();
     match_control_flow_result();
     let_else_result();
+    vector_result();
 }
