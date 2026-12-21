@@ -37,6 +37,9 @@ mod let_else_result;
 #[path = "013_vector.rs"]
 mod vector_result;
 
+#[path = "014_string_common_collection.rs"]
+mod string_result;
+
 use create_user::*;
 use data_types::*;
 use functions::*;
@@ -50,6 +53,7 @@ use enum_fn::enum_fn;
 use match_control_flow_result::*;
 use let_else_result::*;
 use vector_result::*;
+use string_result::*;
 
 fn main() {
     guess_game();
@@ -65,4 +69,5 @@ fn main() {
     match_control_flow_result();
     let_else_result();
     vector_result();
+    string_result();
 }
