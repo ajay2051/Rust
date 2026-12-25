@@ -52,6 +52,9 @@ mod generics_result;
 #[path = "018_traits.rs"]
 mod trailts_result;
 
+#[path = "019_lifetimes.rs"]
+mod lifetimes_results;
+
 use create_user::*;
 use data_types::*;
 use functions::*;
@@ -70,6 +73,7 @@ use error_results::*;
 use hash_map_result::*;
 use generics_result::*;
 use trailts_result::*;
+use lifetimes_results::*;
 
 fn main() {
     guess_game();
@@ -90,4 +94,5 @@ fn main() {
     error_results();
     generics_result();
     trailts_result();
+    lifetimes_results();
 }
