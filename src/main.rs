@@ -46,8 +46,11 @@
 // #[path = "016_errors_with_result.rs"]
 // mod error_results;
 
-#[path = "017_generics.rs"]
-mod generics_result;
+// #[path = "017_generics.rs"]
+// mod generics_result;
+
+#[path = "018_traits.rs"]
+mod trailts_result;
 
 // use create_user::*;
 // use data_types::*;
@@ -65,7 +68,8 @@ mod generics_result;
 // use string_result::*;
 // use error_results::*;
 // use hash_map_result::*;
-use generics_result::*;
+// use generics_result::*;
+use trailts_result::*;
 
 fn main() {
     // guess_game();
@@ -84,5 +88,6 @@ fn main() {
     // string_result();
     // hash_map_result();
     // error_results();
-    generics_result();
+    // generics_result();
+    trailts_result();
 }
